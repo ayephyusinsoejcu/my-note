@@ -14,7 +14,7 @@
 
 Open RStudio, open a script, and run each section independently. All examples use built-in or synthetic data; no packages are needed except the standard recommended `class` package. To practise CSV import, create your own CSV and replace the example filename.
 
-## Mini challenges (before the exam)
+## Note
 
 1. Import your own CSV and count missing values for each column.
 2. Remove duplicates and justify a missing-value strategy.
@@ -22,10 +22,6 @@ Open RStudio, open a script, and run each section independently. All examples us
 4. Calculate Euclidean distance between two new points by hand and in R.
 5. Fit a regression model and interpret slope, residuals and RMSE.
 6. Use a held-out test set and calculate classification accuracy.
-
-## GitHub setup
-
-Create a private repository named `MA1580-R-Practice`, choose **Add file → Upload files**, upload the extracted files and commit. Do not publish course test questions or restricted course materials.
 
 ## Exam checklist
 
